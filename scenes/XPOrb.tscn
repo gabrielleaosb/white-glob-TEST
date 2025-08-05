@@ -1,0 +1,58 @@
+[gd_scene load_steps=9 format=3 uid="uid://bniay5qtkl4j4"]
+
+[ext_resource type="Texture2D" uid="uid://copio0warxbp6" path="res://sprites/XPOrb.png" id="1_5f2ua"]
+[ext_resource type="Script" uid="uid://dy6ju1yn5e8yk" path="res://scripts/xp_orb.gd" id="1_ag5pc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ag5pc"]
+atlas = ExtResource("1_5f2ua")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0k1yy"]
+atlas = ExtResource("1_5f2ua")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43vai"]
+atlas = ExtResource("1_5f2ua")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7xjdj"]
+atlas = ExtResource("1_5f2ua")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nijym"]
+animations = [{
+"frames": [{
+"duration": 1.41,
+"texture": SubResource("AtlasTexture_ag5pc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0k1yy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43vai")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7xjdj")
+}],
+"loop": true,
+"name": &"XPOrb",
+"speed": 4.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5f2ua"]
+radius = 12.0
+
+[node name="XPOrb" type="Area2D"]
+script = ExtResource("1_ag5pc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+process_mode = 1
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_nijym")
+animation = &"XPOrb"
+autoplay = "XPOrb"
+frame_progress = 0.274574
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_5f2ua")

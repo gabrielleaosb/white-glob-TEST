@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://dcrbqeta3va0t"]
+
+[ext_resource type="Script" uid="uid://gf81wujoaaa4" path="res://scripts/player.gd" id="1_v6fml"]
+[ext_resource type="Texture2D" uid="uid://bst5fuvnmd8nk" path="res://sprites/WhitePlayer.png" id="2_3li8b"]
+[ext_resource type="PackedScene" uid="uid://cajfvbwn8bhtq" path="res://scenes/Projectile.tscn" id="2_mdl7e"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mdl7e"]
+radius = 7.67391
+
+[node name="Player" type="CharacterBody2D"]
+process_mode = 1
+scale = Vector2(3, 3)
+collision_mask = 2
+script = ExtResource("1_v6fml")
+projectile_scene = ExtResource("2_mdl7e")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_3li8b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_mdl7e")
+
+[node name="DamageLabel" type="Label" parent="."]
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.658911, 1.9132e-06, 5.29438e-07, 1)
+theme_override_font_sizes/font_size = 20

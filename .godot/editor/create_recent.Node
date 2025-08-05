@@ -1,0 +1,14 @@
+Label
+HBoxContainer
+Button
+Panel
+Control
+TextureRect
+VBoxContainer
+MarginContainer
+CollisionShape2D
+AnimatedSprite2D
+Area2D
+Timer
+Sprite2D
+Node2D

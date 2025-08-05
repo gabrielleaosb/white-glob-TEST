@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://cajfvbwn8bhtq"]
+
+[ext_resource type="Texture2D" uid="uid://6jvjgitxghdp" path="res://sprites/Bullet.png" id="1_dprbf"]
+[ext_resource type="Script" uid="uid://ci6p08njjj2m4" path="res://scripts/projectile.gd" id="1_vihyi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vihyi"]
+radius = 5.67646
+
+[node name="Projectile" type="Area2D"]
+process_mode = 1
+scale = Vector2(3, 3)
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_vihyi")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_dprbf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_vihyi")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

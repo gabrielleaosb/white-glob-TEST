@@ -1,0 +1,30 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1754355328
+icon.svg::CompressedTexture2D/CompressedTexture2D::3528737171336407595::1754331289::1754331297::1::::<><><>0<>0<>d53d57f2a19144b76b1d06e1edcbff75<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://scenes/::1754348642
+Enemy2.tscn::PackedScene/PackedScene::3111347518026136977::1754348619::0::1::::<><><>0<>0<><>::uid://bfgsqdbc5gw8s::::res://scripts/enemy.gd<>uid://cfovq4aymuf0w::::res://sprites/Virus Model 1.png
+Enemy.tscn::PackedScene/PackedScene::1942902731775477846::1754348619::0::1::::<><><>0<>0<><>::uid://tkknqmmslpt5::::res://sprites/bacteriaModel.png<>uid://bfgsqdbc5gw8s::::res://scripts/enemy.gd
+HUD.tscn::PackedScene/PackedScene::2719297607617054164::1754348619::0::1::::<><><>0<>0<><>::uid://dmcir8s4dp80k::::res://scripts/hud.gd
+Main.tscn::PackedScene/PackedScene::7153459620950165214::1754348619::0::1::::<><><>0<>0<><>::uid://dmq6rnwe72qja::::res://scripts/main.gd<>uid://dcrbqeta3va0t::::res://scenes/Player.tscn<>uid://be0io1b34rgbc::::res://scenes/HUD.tscn<>uid://b1ie1tw522hon::::res://scenes/UpgradeMenu.tscn
+MainMenu.tscn::PackedScene/PackedScene::7157421703925446487::1754348619::0::1::::<><><>0<>0<><>::uid://vp2qbbqlaicd::::res://scripts/main_menu.gd<>uid://c211uqf73cy3w::::res://sprites/Backrground.png
+Player.tscn::PackedScene/PackedScene::7334823689352557069::1754348642::0::1::::<><><>0<>0<><>::uid://gf81wujoaaa4::::res://scripts/player.gd<>uid://bst5fuvnmd8nk::::res://sprites/WhitePlayer.png<>uid://cajfvbwn8bhtq::::res://scenes/Projectile.tscn
+Projectile.tscn::PackedScene/PackedScene::4791761940952430186::1754348431::0::1::::<><><>0<>0<><>::uid://6jvjgitxghdp::::res://sprites/Bullet.png<>uid://ci6p08njjj2m4::::res://scripts/projectile.gd
+UpgradeMenu.tscn::PackedScene/PackedScene::4228135972256577869::1754348619::0::1::::<><><>0<>0<><>::uid://dgd2ssrpq6g7h::::res://scripts/upgrade_menu.gd
+XPOrb.tscn::PackedScene/PackedScene::3315435133368195355::1754348431::0::1::::<><><>0<>0<><>::uid://copio0warxbp6::::res://sprites/XPOrb.png<>uid://dy6ju1yn5e8yk::::res://scripts/xp_orb.gd
+::res://scripts/::1754348616
+enemy.gd::GDScript/GDScript::2750872806225974492::1754347453::0::1::::<>CharacterBody2D<><>0<>0<><>::
+hud.gd::GDScript/GDScript::8006174787081625384::1754347946::0::1::::<>CanvasLayer<><>0<>0<><>::
+main.gd::GDScript/GDScript::8036471521087625290::1754348166::0::1::::<>Node2D<><>0<>0<><>::
+main_menu.gd::GDScript/GDScript::1506599369026579927::1754341328::0::1::::<>Control<><>0<>0<><>::
+player.gd::GDScript/GDScript::433506228838732829::1754348616::0::1::::<>CharacterBody2D<><>0<>0<><>::
+projectile.gd::GDScript/GDScript::5399304980379776985::1754335993::0::1::::<>Area2D<><>0<>0<><>::
+upgrade_menu.gd::GDScript/GDScript::7588260721650776311::1754346991::0::1::::<>Control<><>0<>0<><>::
+xp_orb.gd::GDScript/GDScript::8908373580894286046::1754348209::0::1::::<>Area2D<><>0<>0<><>::
+::res://sprites/::1754341645
+Backrground.png::CompressedTexture2D/CompressedTexture2D::6723229174497739326::1754341644::1754341645::1::::<><><>0<>0<>e9d94275b6360148c1687d20c3029451<>res://.godot/imported/Backrground.png-decb625ad40cda705b90b07bec24d413.ctex::
+bacteriaModel.png::CompressedTexture2D/CompressedTexture2D::1354863051392626136::1754331772::1754331772::1::::<><><>0<>0<>c752cd66f6b3e4868fe310a977e85407<>res://.godot/imported/bacteriaModel.png-24252646bc548e9071957a016d9055ee.ctex::
+Bullet.png::CompressedTexture2D/CompressedTexture2D::2195725009951570705::1754331441::1754331441::1::::<><><>0<>0<>4945f892f9503276988a9785ebd76e42<>res://.godot/imported/Bullet.png-3a32b8b87b84a53a1bbe38925ba32aba.ctex::
+Leukocyte Model 1.png::CompressedTexture2D/CompressedTexture2D::3150671984896359431::1754331768::1754331768::1::::<><><>0<>0<>50648918e5bdb7b6e2f848b189fe4aa8<>res://.godot/imported/Leukocyte Model 1.png-61f892ba8ef2b32ccab604def8f27f1b.ctex::
+Virus Model 1.png::CompressedTexture2D/CompressedTexture2D::5153992027968208092::1754331452::1754331453::1::::<><><>0<>0<>5b69772ceea8a977bfd2fe9ac7a71c24<>res://.godot/imported/Virus Model 1.png-e3d69f8a8b7ba0931bc20bb73382b8a1.ctex::
+WhitePlayer.png::CompressedTexture2D/CompressedTexture2D::3690874568772086784::1754331437::1754331437::1::::<><><>0<>0<>2a95d09154f9033fb838a885d8bdc810<>res://.godot/imported/WhitePlayer.png-f9781cf2ea29755a1a66f4d881c52f8b.ctex::
+XPOrb.png::CompressedTexture2D/CompressedTexture2D::5786962928779426537::1754338858::1754338858::1::::<><><>0<>0<>59dede4b085d2861a0b6b13621a7f670<>res://.godot/imported/XPOrb.png-cae46b798d221e455b1d7bcf2f5a7aff.ctex::

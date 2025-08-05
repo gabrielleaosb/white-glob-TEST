@@ -1,0 +1,93 @@
+[gd_scene load_steps=5 format=3 uid="uid://c86go1wkk67d7"]
+
+[ext_resource type="Script" uid="uid://dmq6rnwe72qja" path="res://scripts/main.gd" id="1_0bbpv"]
+[ext_resource type="PackedScene" uid="uid://dcrbqeta3va0t" path="res://scenes/Player.tscn" id="1_elqb8"]
+[ext_resource type="PackedScene" uid="uid://be0io1b34rgbc" path="res://scenes/HUD.tscn" id="3_rarhs"]
+
+[sub_resource type="Theme" id="Theme_0bbpv"]
+default_font_size = 45
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_0bbpv")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 649.0
+color = Color(0.0941176, 0.254902, 0.121569, 1)
+
+[node name="Player" parent="." instance=ExtResource("1_elqb8")]
+position = Vector2(586, 337)
+
+[node name="HUD" parent="." instance=ExtResource("3_rarhs")]
+
+[node name="EnemySpawnTimer" type="Timer" parent="."]
+autostart = true
+
+[node name="EnemyContainer" type="Node2D" parent="."]
+
+[node name="GameTimer" type="Timer" parent="."]
+autostart = true
+
+[node name="PauseMenu" type="Control" parent="."]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 0
+offset_left = -2.0
+offset_right = 1278.0
+offset_bottom = 720.0
+scale = Vector2(0.9, 0.9)
+
+[node name="Panel" type="Panel" parent="PauseMenu"]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="Label" type="Label" parent="PauseMenu/Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -152.222
+offset_top = 187.778
+offset_right = 147.778
+offset_bottom = 250.778
+grow_horizontal = 2
+theme = SubResource("Theme_0bbpv")
+text = "Pausado"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Button" type="Button" parent="PauseMenu/Panel"]
+custom_minimum_size = Vector2(120, 34)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = 26.6667
+offset_right = 60.0
+offset_bottom = 60.6667
+grow_horizontal = 2
+grow_vertical = 2
+text = "Continuar"
+
+[node name="Button2" type="Button" parent="PauseMenu/Panel"]
+custom_minimum_size = Vector2(120, 34)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = 78.8889
+offset_right = 60.0
+offset_bottom = 112.889
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sair"
+
+[connection signal="timeout" from="EnemySpawnTimer" to="." method="_on_enemy_spawn_timer_timeout"]
+[connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]

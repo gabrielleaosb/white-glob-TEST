@@ -1,0 +1,107 @@
+[gd_scene load_steps=6 format=3 uid="uid://be0io1b34rgbc"]
+
+[ext_resource type="Script" uid="uid://dmcir8s4dp80k" path="res://scripts/hud.gd" id="1_qpvh6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fls4u"]
+bg_color = Color(0.125649, 0.254905, 0.263649, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qpvh6"]
+bg_color = Color(0.995722, 0, 0.250939, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1etfg"]
+bg_color = Color(0.837239, 0.78251, 0.19824, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_qpvh6"]
+font_size = 30
+
+[node name="HUD" type="CanvasLayer"]
+process_mode = 1
+script = ExtResource("1_qpvh6")
+
+[node name="LifeBar" type="ProgressBar" parent="."]
+process_mode = 1
+custom_minimum_size = Vector2(200, 30)
+offset_left = 68.0
+offset_top = 34.0
+offset_right = 285.0
+offset_bottom = 78.0
+theme_override_styles/background = SubResource("StyleBoxFlat_fls4u")
+theme_override_styles/fill = SubResource("StyleBoxFlat_qpvh6")
+value = 100.0
+show_percentage = false
+
+[node name="LifeLabel" type="Label" parent="LifeBar"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 10.0
+offset_right = 208.0
+offset_bottom = 33.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="XPBar" type="ProgressBar" parent="."]
+custom_minimum_size = Vector2(260, 0)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -130.0
+offset_top = -54.0
+offset_right = 130.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/fill = SubResource("StyleBoxFlat_1etfg")
+value = 50.0
+show_percentage = false
+
+[node name="LevelLabel" type="Label" parent="XPBar"]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 0
+offset_top = -24.0
+offset_right = 260.0
+offset_bottom = -1.0
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="TimerLabel" type="Label" parent="."]
+process_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -60.0
+offset_top = 29.0
+offset_right = 60.0
+offset_bottom = 80.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+label_settings = SubResource("LabelSettings_qpvh6")
+horizontal_alignment = 1
+vertical_alignment = 1
